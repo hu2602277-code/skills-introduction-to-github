@@ -1,0 +1,7 @@
+my-noGit Practical Activity 1
+
+Name: Habibullah Habib
+Student ID: 102349
+
+I am practising Git and GitHub.
+I have cloned my repository and created a new file using VS Code.
