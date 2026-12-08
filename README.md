@@ -1,16 +1,22 @@
-# Introduction to GitHub
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+# Git Practical Activity 1
 
-Hey hu2602277-code!
+## Student Information
+- **Name:** Habibullah Habib
+- **Student ID:** 102349
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+## What I Learned
+- Cloning a GitHub repository
+- Creating and editing files using VS Code
+- Using Git Add, Commit and Push
+- Creating and switching branches
+- Creating Pull Requests
+- Merging Pull Requests
+- Deleting old branches
 
-Remember, it's self-paced so feel free to take a break! ☕️
+## Practical Work
+I successfully practised Git and GitHub workflows using Git Bash, VS Code and GitHub.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/hu2602277-code/skills-introduction-to-github/issues/1)
-
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+## Repository
+This repository contains my practical activity files.
 
