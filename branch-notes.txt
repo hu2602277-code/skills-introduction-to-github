@@ -1,0 +1,4 @@
+My Feature Branch Notes
+
+I created a new branch named feature-notes.
+I am learning how to work with Git branches.
